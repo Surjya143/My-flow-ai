@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d18">
+  <meta name="description" content="MY FLOW AI — your private AI creative studio.">
+  <title>MY FLOW AI — Creative Studio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="MY FLOW AI home">
+        <span class="brand-mark">✦</span><span>MY FLOW <b>AI</b></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span>⌂</span> Overview</button>
+        <button class="nav-item" data-page="text-video"><span>▶</span> Text to Video</button>
+        <button class="nav-item" data-page="image-video"><span>▧</span> Image to Video</button>
+        <button class="nav-item" data-page="image"><span>▤</span> Image Generator</button>
+        <button class="nav-item" data-page="avatar"><span>◉</span> Talking Avatar</button>
+        <button class="nav-item" data-page="characters"><span>♙</span> Characters</button>
+        <button class="nav-item" data-page="scenes"><span>▦</span> Scene Builder</button>
+        <button class="nav-item" data-page="ads"><span>✧</span> Ad Creator</button>
+        <button class="nav-item" data-page="projects"><span>▣</span> My Projects</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="secure-note"><span class="secure-dot"></span><div><b>Private workspace</b><small>Your projects stay yours</small></div></div>
+        <button class="profile-button"><span class="avatar">U</span><span><b>Your account</b><small>Local preview</small></span><span class="more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+        <div class="crumb">Creative Studio <span>/</span> <b id="currentCrumb">Overview</b></div>
+        <div class="top-actions"><span class="status-pill"><i></i> Studio preview</span><button class="help-button" title="Help">?</button></div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="welcome-row">
+          <div><div class="eyebrow">YOUR CREATIVE SPACE</div><h1>Make something <em>amazing.</em></h1><p class="muted">Create videos, images and ads from one private workspace.</p></div>
+          <button class="primary-button" data-go="text-video">＋ New creation</button>
+        </div>
+        <div class="hero-card">
+          <div class="hero-copy"><span class="hero-tag">MY FLOW AI STUDIO</span><h2>Your ideas.<br><em>In motion.</em></h2><p>Turn a simple prompt into a creative starting point. Choose a tool and bring your next idea to life.</p><button class="light-button" data-go="text-video">Start creating <span>→</span></button></div>
+          <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="art-window"><div class="art-top"><i></i><i></i><i></i></div><div class="art-play">▶</div><div class="art-caption">YOUR NEXT BIG IDEA</div></div><div class="spark s1">✦</div><div class="spark s2">✧</div></div>
+        </div>
+        <div class="section-heading"><div><h2>Choose your creation tool</h2><p class="muted">Start with the format you want to make.</p></div><span class="small-label">8 TOOLS</span></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-go="text-video"><span class="tool-icon mint">▶</span><b>Text to Video</b><small>Turn a prompt into a video</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-go="image-video"><span class="tool-icon blue">▧</span><b>Image to Video</b><small>Animate your still images</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-go="image"><span class="tool-icon violet">▤</span><b>Image Generator</b><small>Create visuals from text</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-go="avatar"><span class="tool-icon peach">◉</span><b>Talking Avatar</b><small>Avatar and lip-sync studio</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-go="characters"><span class="tool-icon yellow">♙</span><b>Characters</b><small>Build consistent characters</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-go="scenes"><span class="tool-icon mint">▦</span><b>Scene Builder</b><small>Plan shots and transitions</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-go="ads"><span class="tool-icon peach">✧</span><b>Ad Creator</b><small>Make product and social ads</small><span class="card-arrow">↗</span></button>
+          <button class="tool-card" data-go="projects"><span class="tool-icon blue">▣</span><b>My Projects</b><small>Find your creative work</small><span class="card-arrow">↗</span></button>
+        </div>
+        <div class="bottom-note"><span>✦</span><div><b>Built to grow with your creativity</b><p>AI generation, secure accounts and cloud project storage will be connected in later integration steps. This preview does not generate AI media yet.</p></div></div>
+      </section>
+
+      <section class="page" id="page-workspace">
+        <div class="eyebrow">CREATION WORKSPACE</div><h1 id="workspaceTitle">Text to Video</h1>
+        <p class="muted" id="workspaceDescription">Describe the video you want to create.</p>
+        <div class="workspace-card">
+          <label for="promptInput">YOUR PROMPT</label>
+          <textarea id="promptInput" rows="5" placeholder="Describe your idea in detail..."></textarea>
+          <div class="form-row"><label class="upload-box" for="fileInput"><span>＋</span><b>Add an image or reference</b><small>Optional · JPG, PNG, WEBP</small><input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp"></label><div class="settings-box"><b>Creation settings</b><small>Format <strong>9:16 · Vertical</strong></small><small>Quality <strong>To be configured</strong></small><small>Provider <strong>Not connected</strong></small></div></div>
+          <button class="primary-button" id="generateButton">Prepare creation</button>
+          <p class="notice" id="workspaceNotice">Preview only: no AI provider is connected yet. We will connect a real provider before enabling generation.</p>
+        </div>
+      </section>
+
+      <section class="page" id="page-projects">
+        <div class="eyebrow">YOUR LIBRARY</div><h1>My Projects</h1><p class="muted">Your saved creations will appear here.</p>
+        <div class="empty-state"><div class="empty-icon">▣</div><h2>Your creative library starts here</h2><p>Once project storage is connected, your images, videos and drafts will be organized here.</p><button class="primary-button" data-go="text-video">Create your first project</button></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
